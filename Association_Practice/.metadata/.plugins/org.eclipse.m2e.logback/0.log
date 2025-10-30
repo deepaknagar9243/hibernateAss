@@ -1,0 +1,343 @@
+2025-09-19 13:50:20,475 [Worker-5: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is not available. Remote download required.
+2025-09-19 13:51:31,108 [Worker-6: Launching mavenrun-4eed2e03-3642-4f15-b0a5-25ab5e98a7f6] INFO  o.eclipse.m2e.core.internal.Bundles - getClasspathEntries(Bundle=org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013 [364])
+2025-09-19 13:51:31,115 [Worker-6: Launching mavenrun-4eed2e03-3642-4f15-b0a5-25ab5e98a7f6] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013
+2025-09-19 13:51:31,116 [Worker-6: Launching mavenrun-4eed2e03-3642-4f15-b0a5-25ab5e98a7f6] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\aopalliance-1.0.jar
+2025-09-19 13:51:31,116 [Worker-6: Launching mavenrun-4eed2e03-3642-4f15-b0a5-25ab5e98a7f6] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\guice-5.1.0.jar
+2025-09-19 13:51:31,117 [Worker-6: Launching mavenrun-4eed2e03-3642-4f15-b0a5-25ab5e98a7f6] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\httpclient-4.5.14.jar
+2025-09-19 13:51:31,117 [Worker-6: Launching mavenrun-4eed2e03-3642-4f15-b0a5-25ab5e98a7f6] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\httpcore-4.4.16.jar
+2025-09-19 13:51:31,118 [Worker-6: Launching mavenrun-4eed2e03-3642-4f15-b0a5-25ab5e98a7f6] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\jansi-2.4.1.jar
+2025-09-19 13:51:31,118 [Worker-6: Launching mavenrun-4eed2e03-3642-4f15-b0a5-25ab5e98a7f6] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\jcl-over-slf4j-1.7.36.jar
+2025-09-19 13:51:31,118 [Worker-6: Launching mavenrun-4eed2e03-3642-4f15-b0a5-25ab5e98a7f6] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-artifact-3.9.9.jar
+2025-09-19 13:51:31,119 [Worker-6: Launching mavenrun-4eed2e03-3642-4f15-b0a5-25ab5e98a7f6] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-builder-support-3.9.9.jar
+2025-09-19 13:51:31,119 [Worker-6: Launching mavenrun-4eed2e03-3642-4f15-b0a5-25ab5e98a7f6] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-compat-3.9.9.jar
+2025-09-19 13:51:31,120 [Worker-6: Launching mavenrun-4eed2e03-3642-4f15-b0a5-25ab5e98a7f6] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-core-3.9.9.jar
+2025-09-19 13:51:31,120 [Worker-6: Launching mavenrun-4eed2e03-3642-4f15-b0a5-25ab5e98a7f6] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-embedder-3.9.9.jar
+2025-09-19 13:51:31,120 [Worker-6: Launching mavenrun-4eed2e03-3642-4f15-b0a5-25ab5e98a7f6] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-model-3.9.9.jar
+2025-09-19 13:51:31,121 [Worker-6: Launching mavenrun-4eed2e03-3642-4f15-b0a5-25ab5e98a7f6] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-model-builder-3.9.9.jar
+2025-09-19 13:51:31,122 [Worker-6: Launching mavenrun-4eed2e03-3642-4f15-b0a5-25ab5e98a7f6] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-plugin-api-3.9.9.jar
+2025-09-19 13:51:31,122 [Worker-6: Launching mavenrun-4eed2e03-3642-4f15-b0a5-25ab5e98a7f6] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-repository-metadata-3.9.9.jar
+2025-09-19 13:51:31,123 [Worker-6: Launching mavenrun-4eed2e03-3642-4f15-b0a5-25ab5e98a7f6] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-resolver-api-1.9.22.jar
+2025-09-19 13:51:31,124 [Worker-6: Launching mavenrun-4eed2e03-3642-4f15-b0a5-25ab5e98a7f6] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-resolver-connector-basic-1.9.22.jar
+2025-09-19 13:51:31,124 [Worker-6: Launching mavenrun-4eed2e03-3642-4f15-b0a5-25ab5e98a7f6] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-resolver-impl-1.9.22.jar
+2025-09-19 13:51:31,125 [Worker-6: Launching mavenrun-4eed2e03-3642-4f15-b0a5-25ab5e98a7f6] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-resolver-named-locks-1.9.22.jar
+2025-09-19 13:51:31,125 [Worker-6: Launching mavenrun-4eed2e03-3642-4f15-b0a5-25ab5e98a7f6] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-resolver-provider-3.9.9.jar
+2025-09-19 13:51:31,125 [Worker-6: Launching mavenrun-4eed2e03-3642-4f15-b0a5-25ab5e98a7f6] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-resolver-spi-1.9.22.jar
+2025-09-19 13:51:31,126 [Worker-6: Launching mavenrun-4eed2e03-3642-4f15-b0a5-25ab5e98a7f6] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-resolver-transport-file-1.9.22.jar
+2025-09-19 13:51:31,126 [Worker-6: Launching mavenrun-4eed2e03-3642-4f15-b0a5-25ab5e98a7f6] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-resolver-transport-http-1.9.22.jar
+2025-09-19 13:51:31,127 [Worker-6: Launching mavenrun-4eed2e03-3642-4f15-b0a5-25ab5e98a7f6] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-resolver-transport-wagon-1.9.22.jar
+2025-09-19 13:51:31,127 [Worker-6: Launching mavenrun-4eed2e03-3642-4f15-b0a5-25ab5e98a7f6] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-resolver-util-1.9.22.jar
+2025-09-19 13:51:31,128 [Worker-6: Launching mavenrun-4eed2e03-3642-4f15-b0a5-25ab5e98a7f6] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-settings-3.9.9.jar
+2025-09-19 13:51:31,128 [Worker-6: Launching mavenrun-4eed2e03-3642-4f15-b0a5-25ab5e98a7f6] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-settings-builder-3.9.9.jar
+2025-09-19 13:51:31,129 [Worker-6: Launching mavenrun-4eed2e03-3642-4f15-b0a5-25ab5e98a7f6] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-shared-utils-3.4.2.jar
+2025-09-19 13:51:31,129 [Worker-6: Launching mavenrun-4eed2e03-3642-4f15-b0a5-25ab5e98a7f6] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\org.eclipse.sisu.inject-0.9.0.M3.jar
+2025-09-19 13:51:31,129 [Worker-6: Launching mavenrun-4eed2e03-3642-4f15-b0a5-25ab5e98a7f6] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\org.eclipse.sisu.plexus-0.9.0.M3.jar
+2025-09-19 13:51:31,130 [Worker-6: Launching mavenrun-4eed2e03-3642-4f15-b0a5-25ab5e98a7f6] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\plexus-build-api-0.0.7.jar
+2025-09-19 13:51:31,130 [Worker-6: Launching mavenrun-4eed2e03-3642-4f15-b0a5-25ab5e98a7f6] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\plexus-build-api-1.2.0.jar
+2025-09-19 13:51:31,130 [Worker-6: Launching mavenrun-4eed2e03-3642-4f15-b0a5-25ab5e98a7f6] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\plexus-cipher-2.0.jar
+2025-09-19 13:51:31,131 [Worker-6: Launching mavenrun-4eed2e03-3642-4f15-b0a5-25ab5e98a7f6] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\plexus-classworlds-2.8.0.jar
+2025-09-19 13:51:31,131 [Worker-6: Launching mavenrun-4eed2e03-3642-4f15-b0a5-25ab5e98a7f6] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\plexus-component-annotations-2.1.0.jar
+2025-09-19 13:51:31,132 [Worker-6: Launching mavenrun-4eed2e03-3642-4f15-b0a5-25ab5e98a7f6] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\plexus-interpolation-1.27.jar
+2025-09-19 13:51:31,132 [Worker-6: Launching mavenrun-4eed2e03-3642-4f15-b0a5-25ab5e98a7f6] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\plexus-sec-dispatcher-2.0.jar
+2025-09-19 13:51:31,133 [Worker-6: Launching mavenrun-4eed2e03-3642-4f15-b0a5-25ab5e98a7f6] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\plexus-utils-3.5.1.jar
+2025-09-19 13:51:31,133 [Worker-6: Launching mavenrun-4eed2e03-3642-4f15-b0a5-25ab5e98a7f6] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\plexus-xml-3.0.1.jar
+2025-09-19 13:51:31,134 [Worker-6: Launching mavenrun-4eed2e03-3642-4f15-b0a5-25ab5e98a7f6] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\wagon-file-3.5.3.jar
+2025-09-19 13:51:31,134 [Worker-6: Launching mavenrun-4eed2e03-3642-4f15-b0a5-25ab5e98a7f6] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\wagon-http-3.5.3.jar
+2025-09-19 13:51:31,134 [Worker-6: Launching mavenrun-4eed2e03-3642-4f15-b0a5-25ab5e98a7f6] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\wagon-http-shared-3.5.3.jar
+2025-09-19 13:51:31,135 [Worker-6: Launching mavenrun-4eed2e03-3642-4f15-b0a5-25ab5e98a7f6] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\wagon-provider-api-3.5.3.jar
+2025-09-19 13:51:31,139 [Worker-6: Launching mavenrun-4eed2e03-3642-4f15-b0a5-25ab5e98a7f6] INFO  o.eclipse.m2e.core.internal.Bundles - getClasspathEntries(Bundle=com.google.guava_33.4.8.jre [31])
+2025-09-19 13:51:31,140 [Worker-6: Launching mavenrun-4eed2e03-3642-4f15-b0a5-25ab5e98a7f6] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\com.google.guava_33.4.8.jre.jar
+2025-09-19 13:51:31,140 [Worker-6: Launching mavenrun-4eed2e03-3642-4f15-b0a5-25ab5e98a7f6] INFO  o.eclipse.m2e.core.internal.Bundles - getClasspathEntries(Bundle=slf4j.api_2.0.17 [613])
+2025-09-19 13:51:31,141 [Worker-6: Launching mavenrun-4eed2e03-3642-4f15-b0a5-25ab5e98a7f6] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\slf4j.api_2.0.17.jar
+2025-09-19 13:51:31,141 [Worker-6: Launching mavenrun-4eed2e03-3642-4f15-b0a5-25ab5e98a7f6] INFO  o.eclipse.m2e.core.internal.Bundles - getClasspathEntries(Bundle=jakarta.inject.jakarta.inject-api_1.0.5 [46])
+2025-09-19 13:51:31,142 [Worker-6: Launching mavenrun-4eed2e03-3642-4f15-b0a5-25ab5e98a7f6] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\jakarta.inject.jakarta.inject-api_1.0.5.jar
+2025-09-19 13:51:31,142 [Worker-6: Launching mavenrun-4eed2e03-3642-4f15-b0a5-25ab5e98a7f6] INFO  o.eclipse.m2e.core.internal.Bundles - getClasspathEntries(Bundle=javax.annotation_1.3.5.v20200909-1856 [55])
+2025-09-19 13:51:31,143 [Worker-6: Launching mavenrun-4eed2e03-3642-4f15-b0a5-25ab5e98a7f6] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\javax.annotation_1.3.5.v20200909-1856.jar
+2025-09-19 13:51:31,144 [Worker-6: Launching mavenrun-4eed2e03-3642-4f15-b0a5-25ab5e98a7f6] INFO  o.eclipse.m2e.core.internal.Bundles - getClasspathEntries(Bundle=org.apache.commons.cli_1.9.0 [79])
+2025-09-19 13:51:31,145 [Worker-6: Launching mavenrun-4eed2e03-3642-4f15-b0a5-25ab5e98a7f6] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\org.apache.commons.cli_1.9.0.jar
+2025-09-19 13:51:31,145 [Worker-6: Launching mavenrun-4eed2e03-3642-4f15-b0a5-25ab5e98a7f6] INFO  o.eclipse.m2e.core.internal.Bundles - getClasspathEntries(Bundle=org.apache.commons.commons-codec_1.16.0 [81])
+2025-09-19 13:51:31,146 [Worker-6: Launching mavenrun-4eed2e03-3642-4f15-b0a5-25ab5e98a7f6] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\org.apache.commons.commons-codec_1.16.0.jar
+2025-09-19 13:51:31,146 [Worker-6: Launching mavenrun-4eed2e03-3642-4f15-b0a5-25ab5e98a7f6] INFO  o.eclipse.m2e.core.internal.Bundles - getClasspathEntries(Bundle=com.google.guava.failureaccess_1.0.3 [32])
+2025-09-19 13:51:31,147 [Worker-6: Launching mavenrun-4eed2e03-3642-4f15-b0a5-25ab5e98a7f6] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\com.google.guava.failureaccess_1.0.3.jar
+2025-09-19 13:51:31,167 [Worker-6: Launching mavenrun-4eed2e03-3642-4f15-b0a5-25ab5e98a7f6] INFO  o.e.m.i.launch.MavenLaunchDelegate - Run build in "C:\Users\deepa\AppData\Local\Temp\m2e-archetypeGenerator17992896788544572002":
+2025-09-19 13:51:31,176 [Worker-6: Launching mavenrun-4eed2e03-3642-4f15-b0a5-25ab5e98a7f6] INFO  o.e.m.i.launch.MavenLaunchDelegate -  mvn  -DarchetypeGroupId=org.apache.maven.archetypes -DarchetypeArtifactId=maven-archetype-quickstart -DarchetypeVersion=1.1 -DgroupId=com.infobeans -DartifactId=JPA_19 -Dversion=0.0.1-SNAPSHOT -Dpackage=com.infobeans.JPA_19 -DoutputDirectory=C:\Users\deepa\Desktop\Association_Practice -Dstyle.color=always -U archetype:generate
+2025-09-19 13:52:09,039 [Worker-10: Creating maven-archetype-quickstart] INFO  o.e.m.c.i.p.ProjectConfigurationManager - Collecting project info '/pom.xml' C:\Users\deepa\Desktop\Association_Practice\JPA_19\pom.xml
+2025-09-19 13:52:10,716 [Worker-10: Creating maven-archetype-quickstart] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: com.infobeans:JPA_19:0.0.1-SNAPSHOT @ C:\Users\deepa\Desktop\Association_Practice\JPA_19\pom.xml.
+2025-09-19 13:52:12,850 [Worker-10: Creating maven-archetype-quickstart] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /JPA_19/src/main/java
+2025-09-19 13:52:12,853 [Worker-10: Creating maven-archetype-quickstart] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /JPA_19/src/main/resources
+2025-09-19 13:52:12,861 [Worker-10: Creating maven-archetype-quickstart] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /JPA_19/src/test/java
+2025-09-19 13:52:12,863 [Worker-10: Creating maven-archetype-quickstart] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /JPA_19/src/test/resources
+2025-09-19 13:52:13,186 [Worker-10: Creating maven-archetype-quickstart] INFO  o.e.m.c.i.p.ProjectConfigurationManager - Imported and configured 1 project(s) in 4 sec
+2025-09-19 13:52:15,779 [Worker-0: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_19\src\main\resources
+2025-09-19 13:52:15,788 [Worker-0: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_19\src\test\resources
+2025-09-19 13:52:53,750 [Worker-3: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_19\src\main\resources
+2025-09-19 13:52:53,756 [Worker-3: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_19\src\test\resources
+2025-09-19 13:57:11,004 [Worker-6: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_19\src\main\resources
+2025-09-19 13:57:11,011 [Worker-6: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_19\src\test\resources
+2025-09-19 13:58:16,978 [Worker-14: Building] ERROR o.e.m.c.i.p.r.ProjectRegistryManager - Could not read pom.xml
+org.eclipse.core.runtime.CoreException: Could not read pom.xml
+	at org.eclipse.m2e.core.internal.IMavenToolbox.readModel(IMavenToolbox.java:245)
+	at org.eclipse.m2e.core.internal.project.registry.ProjectRegistryManager.refreshPhase2(ProjectRegistryManager.java:591)
+	at org.eclipse.m2e.core.internal.project.registry.ProjectRegistryManager.refresh(ProjectRegistryManager.java:491)
+	at org.eclipse.m2e.core.internal.project.registry.ProjectRegistryManager.refresh(ProjectRegistryManager.java:370)
+	at org.eclipse.m2e.core.internal.project.registry.ProjectRegistryManager.refresh(ProjectRegistryManager.java:322)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$BuildMethod.getProjectFacade(MavenBuilder.java:146)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$BuildMethod.lambda$0(MavenBuilder.java:84)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.executeBare(MavenExecutionContext.java:458)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:339)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:278)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$BuildMethod.execute(MavenBuilder.java:83)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder.build(MavenBuilder.java:192)
+	at org.eclipse.core.internal.events.BuildManager$2.run(BuildManager.java:1077)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:296)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:352)
+	at org.eclipse.core.internal.events.BuildManager$1.run(BuildManager.java:441)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:444)
+	at org.eclipse.core.internal.events.BuildManager.basicBuildLoop(BuildManager.java:555)
+	at org.eclipse.core.internal.events.BuildManager.basicBuildLoop(BuildManager.java:503)
+	at org.eclipse.core.internal.events.BuildManager.build(BuildManager.java:585)
+	at org.eclipse.core.internal.events.AutoBuildJob.doBuild(AutoBuildJob.java:207)
+	at org.eclipse.core.internal.events.AutoBuildJob.run(AutoBuildJob.java:300)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+Caused by: org.apache.maven.model.io.ModelParseException: processing instruction can not have PITarget with reserved xml name (position: START_TAG seen ...<dependencies>\r\n  <?xml ... @21:9) 
+	at org.apache.maven.model.io.DefaultModelReader.read(DefaultModelReader.java:96)
+	at org.apache.maven.model.io.DefaultModelReader.read(DefaultModelReader.java:74)
+	at org.eclipse.m2e.core.internal.IMavenToolbox.readModel(IMavenToolbox.java:243)
+	... 24 common frames omitted
+Caused by: org.codehaus.plexus.util.xml.pull.XmlPullParserException: processing instruction can not have PITarget with reserved xml name (position: START_TAG seen ...<dependencies>\r\n  <?xml ... @21:9) 
+	at org.codehaus.plexus.util.xml.pull.MXParser.parsePI(MXParser.java:3201)
+	at org.codehaus.plexus.util.xml.pull.MXParser.nextImpl(MXParser.java:1557)
+	at org.codehaus.plexus.util.xml.pull.MXParser.next(MXParser.java:1375)
+	at org.codehaus.plexus.util.xml.pull.MXParser.nextTag(MXParser.java:1357)
+	at org.apache.maven.model.io.xpp3.MavenXpp3Reader.parseModel(MavenXpp3Reader.java:2317)
+	at org.apache.maven.model.io.xpp3.MavenXpp3Reader.read(MavenXpp3Reader.java:623)
+	at org.apache.maven.model.io.xpp3.MavenXpp3Reader.read(MavenXpp3Reader.java:654)
+	at org.apache.maven.model.io.DefaultModelReader.read(DefaultModelReader.java:93)
+	... 26 common frames omitted
+2025-09-19 13:58:18,410 [Worker-14: Building] ERROR o.e.m.c.i.p.r.ProjectRegistryManager - Could not read pom.xml
+org.eclipse.core.runtime.CoreException: Could not read pom.xml
+	at org.eclipse.m2e.core.internal.IMavenToolbox.readModel(IMavenToolbox.java:245)
+	at org.eclipse.m2e.core.internal.project.registry.ProjectRegistryManager.refreshPhase2(ProjectRegistryManager.java:591)
+	at org.eclipse.m2e.core.internal.project.registry.ProjectRegistryManager.refresh(ProjectRegistryManager.java:491)
+	at org.eclipse.m2e.core.internal.project.registry.ProjectRegistryManager.refresh(ProjectRegistryManager.java:370)
+	at org.eclipse.m2e.core.internal.project.registry.ProjectRegistryManager.refresh(ProjectRegistryManager.java:322)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$BuildMethod.getProjectFacade(MavenBuilder.java:146)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$BuildMethod.lambda$0(MavenBuilder.java:84)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.executeBare(MavenExecutionContext.java:458)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:339)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:278)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$BuildMethod.execute(MavenBuilder.java:83)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder.build(MavenBuilder.java:192)
+	at org.eclipse.core.internal.events.BuildManager$2.run(BuildManager.java:1077)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:296)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:352)
+	at org.eclipse.core.internal.events.BuildManager$1.run(BuildManager.java:441)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:444)
+	at org.eclipse.core.internal.events.BuildManager.basicBuildLoop(BuildManager.java:555)
+	at org.eclipse.core.internal.events.BuildManager.basicBuildLoop(BuildManager.java:503)
+	at org.eclipse.core.internal.events.BuildManager.build(BuildManager.java:585)
+	at org.eclipse.core.internal.events.AutoBuildJob.doBuild(AutoBuildJob.java:207)
+	at org.eclipse.core.internal.events.AutoBuildJob.run(AutoBuildJob.java:300)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+Caused by: org.apache.maven.model.io.ModelParseException: processing instruction can not have PITarget with reserved xml name (position: START_TAG seen ...<dependencies>\r\n  <?xml ... @21:9) 
+	at org.apache.maven.model.io.DefaultModelReader.read(DefaultModelReader.java:96)
+	at org.apache.maven.model.io.DefaultModelReader.read(DefaultModelReader.java:74)
+	at org.eclipse.m2e.core.internal.IMavenToolbox.readModel(IMavenToolbox.java:243)
+	... 24 common frames omitted
+Caused by: org.codehaus.plexus.util.xml.pull.XmlPullParserException: processing instruction can not have PITarget with reserved xml name (position: START_TAG seen ...<dependencies>\r\n  <?xml ... @21:9) 
+	at org.codehaus.plexus.util.xml.pull.MXParser.parsePI(MXParser.java:3201)
+	at org.codehaus.plexus.util.xml.pull.MXParser.nextImpl(MXParser.java:1557)
+	at org.codehaus.plexus.util.xml.pull.MXParser.next(MXParser.java:1375)
+	at org.codehaus.plexus.util.xml.pull.MXParser.nextTag(MXParser.java:1357)
+	at org.apache.maven.model.io.xpp3.MavenXpp3Reader.parseModel(MavenXpp3Reader.java:2317)
+	at org.apache.maven.model.io.xpp3.MavenXpp3Reader.read(MavenXpp3Reader.java:623)
+	at org.apache.maven.model.io.xpp3.MavenXpp3Reader.read(MavenXpp3Reader.java:654)
+	at org.apache.maven.model.io.DefaultModelReader.read(DefaultModelReader.java:93)
+	... 26 common frames omitted
+2025-09-19 13:58:30,324 [Worker-15: reload maven project] WARN  o.e.m.c.i.embedder.EclipseLogger - The artifact mysql:mysql-connector-java:jar:8.0.33 has been relocated to com.mysql:mysql-connector-j:jar:8.0.33: MySQL Connector/J artifacts moved to reverse-DNS compliant Maven 2+ coordinates.
+2025-09-19 13:58:30,728 [Worker-3: Building] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: com.infobeans:JPA_19:0.0.1-SNAPSHOT @ C:\Users\deepa\Desktop\Association_Practice\JPA_19\pom.xml.
+2025-09-19 13:58:30,924 [Worker-3: Building] WARN  o.e.m.c.i.embedder.EclipseLogger - The artifact mysql:mysql-connector-java:jar:8.0.33 has been relocated to com.mysql:mysql-connector-j:jar:8.0.33: MySQL Connector/J artifacts moved to reverse-DNS compliant Maven 2+ coordinates.
+2025-09-19 13:58:32,132 [Worker-3: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_19\src\main\resources
+2025-09-19 13:58:32,138 [Worker-3: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_19\src\test\resources
+2025-09-19 13:58:33,492 [Worker-15: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_19\src\main\resources
+2025-09-19 13:58:33,498 [Worker-15: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_19\src\test\resources
+2025-09-19 13:59:15,160 [Worker-1: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_19\src\main\resources
+2025-09-19 13:59:15,167 [Worker-1: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_19\src\test\resources
+2025-09-19 14:01:01,098 [Worker-1: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_19\src\main\resources
+2025-09-19 14:01:01,103 [Worker-1: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_19\src\test\resources
+2025-09-19 14:02:06,397 [Worker-14: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_19\src\main\resources
+2025-09-19 14:02:06,402 [Worker-14: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_19\src\test\resources
+2025-09-19 14:04:54,495 [Worker-3: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_19\src\main\resources
+2025-09-19 14:04:54,502 [Worker-3: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_19\src\test\resources
+2025-09-19 14:05:02,372 [Worker-15: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_19\src\main\resources
+2025-09-19 14:05:02,377 [Worker-15: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_19\src\test\resources
+2025-09-19 14:06:02,634 [Worker-13: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_19\src\main\resources
+2025-09-19 14:06:02,639 [Worker-13: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_19\src\test\resources
+2025-09-19 14:07:55,340 [Worker-6: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_19\src\main\resources
+2025-09-19 14:07:55,347 [Worker-6: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_19\src\test\resources
+2025-09-19 14:08:19,600 [Worker-13: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_19\src\main\resources
+2025-09-19 14:08:19,610 [Worker-13: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_19\src\test\resources
+2025-09-19 14:09:29,406 [Worker-15: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_19\src\main\resources
+2025-09-19 14:09:29,415 [Worker-15: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_19\src\test\resources
+2025-09-19 14:10:17,182 [Worker-1: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_19\src\main\resources
+2025-09-19 14:10:17,192 [Worker-1: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_19\src\test\resources
+2025-09-19 14:10:57,689 [Worker-4: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_19\src\main\resources
+2025-09-19 14:10:57,694 [Worker-4: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_19\src\test\resources
+2025-09-19 14:13:06,465 [Worker-16: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_19\src\main\resources
+2025-09-19 14:13:06,469 [Worker-16: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_19\src\test\resources
+2025-09-19 14:13:08,030 [Worker-17: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_19\src\main\resources
+2025-09-19 14:13:08,039 [Worker-17: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_19\src\test\resources
+2025-09-19 14:15:05,492 [Worker-13: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_19\src\main\resources
+2025-09-19 14:15:05,499 [Worker-13: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_19\src\test\resources
+2025-09-19 14:15:43,680 [Worker-21: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_19\src\main\resources
+2025-09-19 14:15:43,687 [Worker-21: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_19\src\test\resources
+2025-09-19 14:16:35,382 [Worker-20: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_19\src\main\resources
+2025-09-19 14:16:35,387 [Worker-20: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_19\src\test\resources
+2025-09-19 14:16:39,628 [Worker-21: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_19\src\main\resources
+2025-09-19 14:16:39,636 [Worker-21: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_19\src\test\resources
+2025-09-19 14:16:46,532 [Worker-21: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_19\src\main\resources
+2025-09-19 14:16:46,539 [Worker-21: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_19\src\test\resources
+2025-09-19 14:17:21,137 [Worker-13: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_19\src\main\resources
+2025-09-19 14:17:21,145 [Worker-13: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_19\src\test\resources
+2025-09-19 14:23:52,629 [Worker-21: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_19\src\main\resources
+2025-09-19 14:23:52,636 [Worker-21: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_19\src\test\resources
+2025-09-19 14:30:34,588 [Worker-22: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_19\src\main\resources
+2025-09-19 14:30:34,595 [Worker-22: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_19\src\test\resources
+2025-09-19 14:30:56,713 [Worker-21: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_19\src\main\resources
+2025-09-19 14:30:56,720 [Worker-21: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_19\src\test\resources
+2025-09-19 14:31:22,091 [Worker-21: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_19\src\main\resources
+2025-09-19 14:31:22,097 [Worker-21: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_19\src\test\resources
+2025-09-19 14:46:16,319 [Worker-26: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_19\src\main\resources
+2025-09-19 14:46:16,324 [Worker-26: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_19\src\test\resources
+2025-09-19 14:46:47,266 [Worker-27: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_19\src\main\resources
+2025-09-19 14:46:47,272 [Worker-27: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_19\src\test\resources
+2025-09-19 14:48:07,444 [Worker-25: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_19\src\main\resources
+2025-09-19 14:48:07,448 [Worker-25: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_19\src\test\resources
+2025-09-19 14:49:24,922 [Worker-27: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_19\src\main\resources
+2025-09-19 14:49:24,929 [Worker-27: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_19\src\test\resources
+2025-09-19 14:52:00,981 [Worker-27: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_19\src\main\resources
+2025-09-19 14:52:00,987 [Worker-27: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_19\src\test\resources
+2025-09-19 14:54:37,166 [Worker-13: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_19\src\main\resources
+2025-09-19 14:54:37,173 [Worker-13: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_19\src\test\resources
+2025-09-19 15:00:41,602 [Worker-27: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_19\src\main\resources
+2025-09-19 15:00:41,617 [Worker-27: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_19\src\test\resources
+2025-09-22 01:18:32,386 [Worker-7: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is out-of-date. Trying to update.
+2025-09-22 01:27:22,837 [Worker-14: Building] WARN  o.e.m.c.i.embedder.EclipseLogger - The artifact mysql:mysql-connector-java:jar:8.0.33 has been relocated to com.mysql:mysql-connector-j:jar:8.0.33: MySQL Connector/J artifacts moved to reverse-DNS compliant Maven 2+ coordinates.
+2025-09-22 01:27:24,009 [Worker-14: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_19\src\main\resources
+2025-09-22 01:27:24,018 [Worker-14: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_19\src\test\resources
+2025-09-22 01:28:06,878 [Worker-14: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_19\src\main\resources
+2025-09-22 01:28:06,883 [Worker-14: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_19\src\test\resources
+2025-09-22 01:28:18,425 [Worker-1: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_19\src\main\resources
+2025-09-22 01:28:18,433 [Worker-1: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_19\src\test\resources
+2025-09-22 01:29:12,716 [Worker-11: Launching App] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_19\src\main\resources
+2025-09-22 01:29:12,722 [Worker-11: Launching App] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_19\src\test\resources
+2025-09-22 01:33:13,848 [Worker-20: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_19\src\main\resources
+2025-09-22 01:33:13,856 [Worker-20: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_19\src\test\resources
+2025-09-22 01:35:00,473 [Worker-14: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_19\src\main\resources
+2025-09-22 01:35:00,521 [Worker-14: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_19\src\test\resources
+2025-09-22 01:37:58,351 [Worker-1: Launching mavenrun-2486a622-ed99-4b57-94e6-bf3036cb53a3] INFO  o.eclipse.m2e.core.internal.Bundles - getClasspathEntries(Bundle=org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013 [364])
+2025-09-22 01:37:58,358 [Worker-1: Launching mavenrun-2486a622-ed99-4b57-94e6-bf3036cb53a3] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013
+2025-09-22 01:37:58,359 [Worker-1: Launching mavenrun-2486a622-ed99-4b57-94e6-bf3036cb53a3] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\aopalliance-1.0.jar
+2025-09-22 01:37:58,360 [Worker-1: Launching mavenrun-2486a622-ed99-4b57-94e6-bf3036cb53a3] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\guice-5.1.0.jar
+2025-09-22 01:37:58,361 [Worker-1: Launching mavenrun-2486a622-ed99-4b57-94e6-bf3036cb53a3] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\httpclient-4.5.14.jar
+2025-09-22 01:37:58,362 [Worker-1: Launching mavenrun-2486a622-ed99-4b57-94e6-bf3036cb53a3] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\httpcore-4.4.16.jar
+2025-09-22 01:37:58,364 [Worker-1: Launching mavenrun-2486a622-ed99-4b57-94e6-bf3036cb53a3] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\jansi-2.4.1.jar
+2025-09-22 01:37:58,365 [Worker-1: Launching mavenrun-2486a622-ed99-4b57-94e6-bf3036cb53a3] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\jcl-over-slf4j-1.7.36.jar
+2025-09-22 01:37:58,366 [Worker-1: Launching mavenrun-2486a622-ed99-4b57-94e6-bf3036cb53a3] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-artifact-3.9.9.jar
+2025-09-22 01:37:58,367 [Worker-1: Launching mavenrun-2486a622-ed99-4b57-94e6-bf3036cb53a3] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-builder-support-3.9.9.jar
+2025-09-22 01:37:58,368 [Worker-1: Launching mavenrun-2486a622-ed99-4b57-94e6-bf3036cb53a3] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-compat-3.9.9.jar
+2025-09-22 01:37:58,369 [Worker-1: Launching mavenrun-2486a622-ed99-4b57-94e6-bf3036cb53a3] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-core-3.9.9.jar
+2025-09-22 01:37:58,370 [Worker-1: Launching mavenrun-2486a622-ed99-4b57-94e6-bf3036cb53a3] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-embedder-3.9.9.jar
+2025-09-22 01:37:58,371 [Worker-1: Launching mavenrun-2486a622-ed99-4b57-94e6-bf3036cb53a3] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-model-3.9.9.jar
+2025-09-22 01:37:58,374 [Worker-1: Launching mavenrun-2486a622-ed99-4b57-94e6-bf3036cb53a3] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-model-builder-3.9.9.jar
+2025-09-22 01:37:58,375 [Worker-1: Launching mavenrun-2486a622-ed99-4b57-94e6-bf3036cb53a3] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-plugin-api-3.9.9.jar
+2025-09-22 01:37:58,376 [Worker-1: Launching mavenrun-2486a622-ed99-4b57-94e6-bf3036cb53a3] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-repository-metadata-3.9.9.jar
+2025-09-22 01:37:58,377 [Worker-1: Launching mavenrun-2486a622-ed99-4b57-94e6-bf3036cb53a3] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-resolver-api-1.9.22.jar
+2025-09-22 01:37:58,378 [Worker-1: Launching mavenrun-2486a622-ed99-4b57-94e6-bf3036cb53a3] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-resolver-connector-basic-1.9.22.jar
+2025-09-22 01:37:58,379 [Worker-1: Launching mavenrun-2486a622-ed99-4b57-94e6-bf3036cb53a3] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-resolver-impl-1.9.22.jar
+2025-09-22 01:37:58,384 [Worker-1: Launching mavenrun-2486a622-ed99-4b57-94e6-bf3036cb53a3] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-resolver-named-locks-1.9.22.jar
+2025-09-22 01:37:58,384 [Worker-1: Launching mavenrun-2486a622-ed99-4b57-94e6-bf3036cb53a3] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-resolver-provider-3.9.9.jar
+2025-09-22 01:37:58,385 [Worker-1: Launching mavenrun-2486a622-ed99-4b57-94e6-bf3036cb53a3] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-resolver-spi-1.9.22.jar
+2025-09-22 01:37:58,386 [Worker-1: Launching mavenrun-2486a622-ed99-4b57-94e6-bf3036cb53a3] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-resolver-transport-file-1.9.22.jar
+2025-09-22 01:37:58,387 [Worker-1: Launching mavenrun-2486a622-ed99-4b57-94e6-bf3036cb53a3] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-resolver-transport-http-1.9.22.jar
+2025-09-22 01:37:58,388 [Worker-1: Launching mavenrun-2486a622-ed99-4b57-94e6-bf3036cb53a3] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-resolver-transport-wagon-1.9.22.jar
+2025-09-22 01:37:58,390 [Worker-1: Launching mavenrun-2486a622-ed99-4b57-94e6-bf3036cb53a3] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-resolver-util-1.9.22.jar
+2025-09-22 01:37:58,391 [Worker-1: Launching mavenrun-2486a622-ed99-4b57-94e6-bf3036cb53a3] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-settings-3.9.9.jar
+2025-09-22 01:37:58,393 [Worker-1: Launching mavenrun-2486a622-ed99-4b57-94e6-bf3036cb53a3] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-settings-builder-3.9.9.jar
+2025-09-22 01:37:58,395 [Worker-1: Launching mavenrun-2486a622-ed99-4b57-94e6-bf3036cb53a3] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\maven-shared-utils-3.4.2.jar
+2025-09-22 01:37:58,396 [Worker-1: Launching mavenrun-2486a622-ed99-4b57-94e6-bf3036cb53a3] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\org.eclipse.sisu.inject-0.9.0.M3.jar
+2025-09-22 01:37:58,397 [Worker-1: Launching mavenrun-2486a622-ed99-4b57-94e6-bf3036cb53a3] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\org.eclipse.sisu.plexus-0.9.0.M3.jar
+2025-09-22 01:37:58,398 [Worker-1: Launching mavenrun-2486a622-ed99-4b57-94e6-bf3036cb53a3] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\plexus-build-api-0.0.7.jar
+2025-09-22 01:37:58,398 [Worker-1: Launching mavenrun-2486a622-ed99-4b57-94e6-bf3036cb53a3] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\plexus-build-api-1.2.0.jar
+2025-09-22 01:37:58,399 [Worker-1: Launching mavenrun-2486a622-ed99-4b57-94e6-bf3036cb53a3] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\plexus-cipher-2.0.jar
+2025-09-22 01:37:58,399 [Worker-1: Launching mavenrun-2486a622-ed99-4b57-94e6-bf3036cb53a3] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\plexus-classworlds-2.8.0.jar
+2025-09-22 01:37:58,400 [Worker-1: Launching mavenrun-2486a622-ed99-4b57-94e6-bf3036cb53a3] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\plexus-component-annotations-2.1.0.jar
+2025-09-22 01:37:58,400 [Worker-1: Launching mavenrun-2486a622-ed99-4b57-94e6-bf3036cb53a3] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\plexus-interpolation-1.27.jar
+2025-09-22 01:37:58,401 [Worker-1: Launching mavenrun-2486a622-ed99-4b57-94e6-bf3036cb53a3] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\plexus-sec-dispatcher-2.0.jar
+2025-09-22 01:37:58,401 [Worker-1: Launching mavenrun-2486a622-ed99-4b57-94e6-bf3036cb53a3] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\plexus-utils-3.5.1.jar
+2025-09-22 01:37:58,402 [Worker-1: Launching mavenrun-2486a622-ed99-4b57-94e6-bf3036cb53a3] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\plexus-xml-3.0.1.jar
+2025-09-22 01:37:58,402 [Worker-1: Launching mavenrun-2486a622-ed99-4b57-94e6-bf3036cb53a3] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\wagon-file-3.5.3.jar
+2025-09-22 01:37:58,403 [Worker-1: Launching mavenrun-2486a622-ed99-4b57-94e6-bf3036cb53a3] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\wagon-http-3.5.3.jar
+2025-09-22 01:37:58,403 [Worker-1: Launching mavenrun-2486a622-ed99-4b57-94e6-bf3036cb53a3] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\wagon-http-shared-3.5.3.jar
+2025-09-22 01:37:58,404 [Worker-1: Launching mavenrun-2486a622-ed99-4b57-94e6-bf3036cb53a3] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\org.eclipse.m2e.maven.runtime_3.9.900.20250220-2013\jars\wagon-provider-api-3.5.3.jar
+2025-09-22 01:37:58,410 [Worker-1: Launching mavenrun-2486a622-ed99-4b57-94e6-bf3036cb53a3] INFO  o.eclipse.m2e.core.internal.Bundles - getClasspathEntries(Bundle=com.google.guava_33.4.8.jre [31])
+2025-09-22 01:37:58,411 [Worker-1: Launching mavenrun-2486a622-ed99-4b57-94e6-bf3036cb53a3] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\com.google.guava_33.4.8.jre.jar
+2025-09-22 01:37:58,411 [Worker-1: Launching mavenrun-2486a622-ed99-4b57-94e6-bf3036cb53a3] INFO  o.eclipse.m2e.core.internal.Bundles - getClasspathEntries(Bundle=slf4j.api_2.0.17 [613])
+2025-09-22 01:37:58,411 [Worker-1: Launching mavenrun-2486a622-ed99-4b57-94e6-bf3036cb53a3] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\slf4j.api_2.0.17.jar
+2025-09-22 01:37:58,411 [Worker-1: Launching mavenrun-2486a622-ed99-4b57-94e6-bf3036cb53a3] INFO  o.eclipse.m2e.core.internal.Bundles - getClasspathEntries(Bundle=jakarta.inject.jakarta.inject-api_1.0.5 [46])
+2025-09-22 01:37:58,412 [Worker-1: Launching mavenrun-2486a622-ed99-4b57-94e6-bf3036cb53a3] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\jakarta.inject.jakarta.inject-api_1.0.5.jar
+2025-09-22 01:37:58,413 [Worker-1: Launching mavenrun-2486a622-ed99-4b57-94e6-bf3036cb53a3] INFO  o.eclipse.m2e.core.internal.Bundles - getClasspathEntries(Bundle=javax.annotation_1.3.5.v20200909-1856 [55])
+2025-09-22 01:37:58,414 [Worker-1: Launching mavenrun-2486a622-ed99-4b57-94e6-bf3036cb53a3] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\javax.annotation_1.3.5.v20200909-1856.jar
+2025-09-22 01:37:58,414 [Worker-1: Launching mavenrun-2486a622-ed99-4b57-94e6-bf3036cb53a3] INFO  o.eclipse.m2e.core.internal.Bundles - getClasspathEntries(Bundle=org.apache.commons.cli_1.9.0 [79])
+2025-09-22 01:37:58,415 [Worker-1: Launching mavenrun-2486a622-ed99-4b57-94e6-bf3036cb53a3] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\org.apache.commons.cli_1.9.0.jar
+2025-09-22 01:37:58,415 [Worker-1: Launching mavenrun-2486a622-ed99-4b57-94e6-bf3036cb53a3] INFO  o.eclipse.m2e.core.internal.Bundles - getClasspathEntries(Bundle=org.apache.commons.commons-codec_1.16.0 [81])
+2025-09-22 01:37:58,416 [Worker-1: Launching mavenrun-2486a622-ed99-4b57-94e6-bf3036cb53a3] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\org.apache.commons.commons-codec_1.16.0.jar
+2025-09-22 01:37:58,416 [Worker-1: Launching mavenrun-2486a622-ed99-4b57-94e6-bf3036cb53a3] INFO  o.eclipse.m2e.core.internal.Bundles - getClasspathEntries(Bundle=com.google.guava.failureaccess_1.0.3 [32])
+2025-09-22 01:37:58,417 [Worker-1: Launching mavenrun-2486a622-ed99-4b57-94e6-bf3036cb53a3] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\deepa\Downloads\sts-4.31.0.RELEASE\plugins\com.google.guava.failureaccess_1.0.3.jar
+2025-09-22 01:37:58,422 [Worker-1: Launching mavenrun-2486a622-ed99-4b57-94e6-bf3036cb53a3] INFO  o.e.m.i.launch.MavenLaunchDelegate - Run build in "C:\Users\deepa\AppData\Local\Temp\m2e-archetypeGenerator7614712340187638555":
+2025-09-22 01:37:58,424 [Worker-1: Launching mavenrun-2486a622-ed99-4b57-94e6-bf3036cb53a3] INFO  o.e.m.i.launch.MavenLaunchDelegate -  mvn  -DarchetypeGroupId=org.apache.maven.archetypes -DarchetypeArtifactId=maven-archetype-quickstart -DarchetypeVersion=1.1 -DgroupId=com.infobeans -DartifactId=JPA_Ass2 -Dversion=0.0.1-SNAPSHOT -Dpackage=com.infobeans.JPA_Ass2 -DoutputDirectory=C:\Users\deepa\Desktop\Association_Practice -Dstyle.color=always -U archetype:generate
+2025-09-22 01:38:35,179 [Worker-14: Creating maven-archetype-quickstart] INFO  o.e.m.c.i.p.ProjectConfigurationManager - Collecting project info '/pom.xml' C:\Users\deepa\Desktop\Association_Practice\JPA_Ass2\pom.xml
+2025-09-22 01:38:35,973 [Worker-14: Creating maven-archetype-quickstart] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: com.infobeans:JPA_Ass2:0.0.1-SNAPSHOT @ C:\Users\deepa\Desktop\Association_Practice\JPA_Ass2\pom.xml.
+2025-09-22 01:38:36,886 [Worker-14: Creating maven-archetype-quickstart] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /JPA_Ass2/src/main/java
+2025-09-22 01:38:36,890 [Worker-14: Creating maven-archetype-quickstart] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /JPA_Ass2/src/main/resources
+2025-09-22 01:38:36,898 [Worker-14: Creating maven-archetype-quickstart] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /JPA_Ass2/src/test/java
+2025-09-22 01:38:36,900 [Worker-14: Creating maven-archetype-quickstart] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /JPA_Ass2/src/test/resources
+2025-09-22 01:38:37,076 [Worker-14: Creating maven-archetype-quickstart] INFO  o.e.m.c.i.p.ProjectConfigurationManager - Imported and configured 1 project(s) in 1 sec
+2025-09-22 01:38:37,505 [Worker-22: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_Ass2\src\main\resources
+2025-09-22 01:38:37,510 [Worker-22: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_Ass2\src\test\resources
+2025-09-22 01:39:10,180 [Worker-20: Building] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: com.infobeans:JPA_Ass2:0.0.1-SNAPSHOT @ C:\Users\deepa\Desktop\Association_Practice\JPA_Ass2\pom.xml.
+2025-09-22 01:39:10,364 [Worker-20: Building] WARN  o.e.m.c.i.embedder.EclipseLogger - The artifact mysql:mysql-connector-java:jar:8.0.33 has been relocated to com.mysql:mysql-connector-j:jar:8.0.33: MySQL Connector/J artifacts moved to reverse-DNS compliant Maven 2+ coordinates.
+2025-09-22 01:39:10,639 [Worker-20: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_Ass2\src\main\resources
+2025-09-22 01:39:10,646 [Worker-20: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_Ass2\src\test\resources
+2025-09-22 01:39:12,080 [Worker-22: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_Ass2\src\main\resources
+2025-09-22 01:39:12,084 [Worker-22: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_Ass2\src\test\resources
+2025-09-22 01:40:16,972 [Worker-21: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_Ass2\src\main\resources
+2025-09-22 01:40:16,977 [Worker-21: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_Ass2\src\test\resources
+2025-09-22 01:40:55,773 [Worker-14: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_Ass2\src\main\resources
+2025-09-22 01:40:55,781 [Worker-14: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_Ass2\src\test\resources
+2025-09-22 01:41:24,827 [Worker-13: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_19\src\main\resources
+2025-09-22 01:41:24,831 [Worker-13: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_19\src\test\resources
+2025-09-22 01:41:54,904 [Worker-14: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_Ass2\src\main\resources
+2025-09-22 01:41:54,907 [Worker-14: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_Ass2\src\test\resources
+2025-09-22 01:42:22,829 [Worker-11: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_Ass2\src\main\resources
+2025-09-22 01:42:22,835 [Worker-11: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_Ass2\src\test\resources
+2025-09-22 01:42:56,293 [Worker-21: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_Ass2\src\main\resources
+2025-09-22 01:42:56,299 [Worker-21: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_Ass2\src\test\resources
+2025-09-22 01:44:09,608 [Worker-21: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_Ass2\src\main\resources
+2025-09-22 01:44:09,616 [Worker-21: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_Ass2\src\test\resources
+2025-09-22 01:44:54,398 [Worker-13: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_Ass2\src\main\resources
+2025-09-22 01:44:54,403 [Worker-13: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_Ass2\src\test\resources
+2025-09-22 01:46:43,061 [Worker-14: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_Ass2\src\main\resources
+2025-09-22 01:46:43,067 [Worker-14: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_Ass2\src\test\resources
+2025-09-22 01:48:16,346 [Worker-24: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_Ass2\src\main\resources
+2025-09-22 01:48:16,350 [Worker-24: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_Ass2\src\test\resources
+2025-09-22 01:48:21,512 [Worker-1: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_Ass2\src\main\resources
+2025-09-22 01:48:21,519 [Worker-1: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_Ass2\src\test\resources
+2025-09-22 01:48:34,023 [Worker-22: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_Ass2\src\main\resources
+2025-09-22 01:48:34,030 [Worker-22: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_Ass2\src\test\resources
+2025-09-22 01:49:15,147 [Worker-20: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_Ass2\src\main\resources
+2025-09-22 01:49:15,154 [Worker-20: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\deepa\Desktop\Association_Practice\JPA_Ass2\src\test\resources
+2025-09-22 13:56:33,046 [Worker-6: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.

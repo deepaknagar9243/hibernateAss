@@ -1,0 +1,71 @@
+package com.assignment4.Enrollment_System;
+
+import java.util.Scanner;
+
+import org.hibernate.Session;
+import org.hibernate.SessionFactory;
+import org.hibernate.Transaction;
+import org.hibernate.boot.MetadataSources;
+import org.hibernate.boot.registry.StandardServiceRegistry;
+import org.hibernate.boot.registry.StandardServiceRegistryBuilder;
+
+import com.assignment1.Product.Product1;
+
+/**
+ * Hello world!
+ *
+ */
+public class App 
+{
+    public static void main( String[] args )
+    {
+        System.out.println( "Hello World!" );
+        
+        StandardServiceRegistry  registry = new  StandardServiceRegistryBuilder().configure("hibernate.cfg.xml").build();
+        SessionFactory factory = new MetadataSources(registry).buildMetadata().buildSessionFactory();
+
+		while (true) {
+			Scanner sc = new Scanner(System.in);
+			System.out.println("Crud operations");
+			System.out.println("1. Insert a new Product:");
+			System.out.println("2. Fetch Students by ID");
+			System.out.println("3. Update Student’s Year of Study");
+			System.out.println("4. Delete Student by RollNumber");
+			System.out.println("5. Exit");
+			System.out.println("Enter your choice:");
+			int choice = Integer.parseInt(sc.nextLine());
+			switch (choice) {
+			case 1:
+
+				System.out.println("Enter Student Id:");
+				int id = Integer.parseInt(sc.nextLine());
+
+				
+				System.out.println("Enter Student RollNumber:");
+				String rollNumber = sc.nextLine();
+				
+				System.out.println("Enter Studentt Name:");
+				String name = sc.nextLine();
+
+				System.out.println("Enter Student Course:");
+				String course = sc.nextLine();
+
+				System.out.println("Enter Product Email:");
+				String email = sc.nextLine();
+
+				System.out.println("Enter Product yearOfStudy:");
+				int yearOfStudy = Integer.parseInt(sc.nextLine());
+
+				Student s = new Student (id, rollNumber, name, course, email, yearOfStudy);
+
+				Session session = factory.openSession();
+				Transaction tx = session.beginTransaction();
+
+				session.persist(s);
+
+				System.out.println("product detail inserted");
+				tx.commit();
+				session.close();
+				break;
+    }
+}

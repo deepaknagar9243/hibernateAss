@@ -1,0 +1,83 @@
+package com.infobeans.One_to_One_Bidirectional;
+
+import java.time.LocalDate;
+import java.util.Scanner;
+
+import org.hibernate.SessionFactory;
+import org.hibernate.boot.MetadataSources;
+import org.hibernate.boot.registry.StandardServiceRegistry;
+import org.hibernate.boot.registry.StandardServiceRegistryBuilder;
+
+import com.mysql.cj.Session;
+
+import jakarta.transaction.Transaction;
+
+/**
+ * Hello world!
+ *
+ */
+public class App {
+	public static void main( String[] args )
+    {
+        System.out.println( "Hello World!" );
+        
+        Scanner sc = new Scanner(System.in);
+        StandardServiceRegistry registry = new StandardServiceRegistryBuilder()
+				.configure("hibernate.cfg.xml").build();
+		SessionFactory sessionfactory = new MetadataSources(registry).buildMetadata().buildSessionFactory();
+
+        while (true) {
+            System.out.println("Citizen  Passport Menu");
+            System.out.println("1. Add Citizen with Passport");
+            System.out.println("2. View All Citizens");
+            System.out.println("3. Update Citizen Age");
+            System.out.println("4. Update Passport Issue Date");
+            System.out.println("5. Delete Citizen (Cascade)");
+            System.out.println("6. Delete Passport (Keep Citizen)");
+            System.out.println("7. Find Citizen by Passport Number (HQL)");
+            System.out.println("8. Find Passport by Citizen Name (HQL)");
+            System.out.println("9. List Citizens Older than 25 (HQL)");
+            System.out.println("10. List Passports Issued After 2020 (HQL)");
+            System.out.println("0. Exit");
+
+            int choice =  Integer.parseInt(sc.nextLine());
+            
+
+            switch (choice) {
+                case 1:{
+                
+                    Session session = sessionfactory.openSession();
+                    Transaction tx = session.beginTransaction();
+
+                    System.out.print("Enter Citizen ID: ");
+                    int cid = Integer.parseInt(sc.nextLine());
+                    System.out.print("Enter Citizen Name: ");
+                    String name = sc.nextLine();
+                    System.out.print("Enter Citizen Age: ");
+                    int age = Integer.parseInt(sc.nextLine());
+
+                    System.out.print("Enter Passport Number: ");
+                    String passportNumber = sc.nextLine();
+                    System.out.print("Enter Issue Date (YYYY-MM-DD): ");
+                    LocalDate issueDate = LocalDate.parse(sc.nextLine());
+
+                    Citizen citizen = new Citizen ();
+                    citizen.setCid(cid);
+                    citizen.setName(name);
+                    citizen.setAge(age);
+                    Passport passport = new Passport(passportNumber, issueDate, citizen);
+
+                    citizen.setPassport(passport);
+                    passport.setCitizen(citizen);
+
+                    session.persist(citizen);
+                    tx.commit();
+                    session.close();
+                    System.out.println("✅ Citizen with Passport Added.");
+                    break;
+                }
+                }
+        
+        
+    }
+}

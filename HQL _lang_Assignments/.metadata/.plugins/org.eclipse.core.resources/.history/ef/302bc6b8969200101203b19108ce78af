@@ -1,0 +1,5 @@
+package com.infobeans.One_to_One_Bidirectional;
+
+public class Citizen {
+
+}

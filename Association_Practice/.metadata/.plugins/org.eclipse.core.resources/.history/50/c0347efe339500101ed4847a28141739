@@ -1,0 +1,17 @@
+package com.infobeans.JPA_19;
+
+import jakarta.persistence.Persistence;
+
+/**
+ * Hello world!
+ *
+ */
+public class App 
+{
+    public static void main( String[] args )
+    {
+        System.out.println( "Hello World!" );
+        
+        EntityManagarFactory factory =  Persistence.createEntityManagerFactory("Myjpa1")
+    }
+}

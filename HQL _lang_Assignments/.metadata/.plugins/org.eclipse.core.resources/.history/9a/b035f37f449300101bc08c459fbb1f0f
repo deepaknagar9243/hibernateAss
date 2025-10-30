@@ -1,0 +1,260 @@
+package com.infobeans.ManyTOMany;
+
+/**
+ * Hello world!
+ *
+ */
+//package com.infobeans.university;
+
+import java.util.List;
+import java.util.Scanner;
+import org.hibernate.Session;
+import org.hibernate.SessionFactory;
+import org.hibernate.Transaction;
+import jakarta.persistence.Query;
+import java.util.ArrayList;
+
+public class UnivApp {
+ public static void main(String[] args) {
+     Scanner sc = new Scanner(System.in);
+     // build sessionFactory like your previous code
+     SessionFactory sessionFactory = HibernateUtil.getSessionFactory();
+
+     while (true) {
+         System.out.println("1. Add University with Students");
+         System.out.println("2. Add Student to University");
+         System.out.println("3. View All Universities with Students");
+         System.out.println("4. Update Student GPA");
+         System.out.println("5. Update University Name");
+         System.out.println("6. Delete Student");
+         System.out.println("7. Delete University");
+         System.out.println("8. Find Students by University (HQL)");
+         System.out.println("9. Find University by Student Name (HQL)");
+         System.out.println("10. List Students with GPA > X (HQL)");
+         System.out.println("11. List Universities with more than N students (HQL)");
+         System.out.println("12. Exit");
+         System.out.print("Enter choice: ");
+         int ch = Integer.parseInt(sc.nextLine());
+         switch (ch) {
+             case 1: {
+                 Session session = sessionFactory.openSession();
+                 Transaction tx = session.beginTransaction();
+
+                 System.out.print("Enter University ID: ");
+                 int uid = Integer.parseInt(sc.nextLine());
+                 System.out.print("Enter University Name: ");
+                 String name = sc.nextLine();
+                 System.out.print("Enter Location: ");
+                 String loc = sc.nextLine();
+
+                 University u = new University(uid, name, loc);
+
+                 System.out.print("How many students to add? ");
+                 int n = Integer.parseInt(sc.nextLine());
+                 for (int i = 0; i < n; i++) {
+                     System.out.print("Student ID: "); int sid = Integer.parseInt(sc.nextLine());
+                     System.out.print("Student Name: "); String sname = sc.nextLine();
+                     System.out.print("Course: "); String course = sc.nextLine();
+                     System.out.print("GPA: "); Double gpa = Double.parseDouble(sc.nextLine());
+                     StudentU s = new StudentU(sid, sname, course, gpa);
+                     u.addStudent(s); // sets both sides
+                 }
+
+                 session.persist(u); // saves university + students (cascade)
+                 tx.commit();
+                 session.close();
+                 break;
+             }
+
+             case 2: {
+                 Session session = sessionFactory.openSession();
+                 Transaction tx = session.beginTransaction();
+
+                 System.out.print("Enter University ID to add student to: ");
+                 int uid = Integer.parseInt(sc.nextLine());
+                 University u = session.get(University.class, uid);
+                 if (u != null) {
+                     System.out.print("Enter Student ID: "); int sid = Integer.parseInt(sc.nextLine());
+                     System.out.print("Enter Student Name: "); String sname = sc.nextLine();
+                     System.out.print("Course: "); String course = sc.nextLine();
+                     System.out.print("GPA: "); Double gpa = Double.parseDouble(sc.nextLine());
+                     StudentU s = new StudentU(sid, sname, course, gpa);
+                     u.addStudent(s);
+                     session.merge(u); // update university -> saves student
+                     System.out.println("Student added.");
+                 } else {
+                     System.out.println("University not found.");
+                 }
+                 tx.commit();
+                 session.close();
+                 break;
+             }
+
+             case 3: {
+                 Session session = sessionFactory.openSession();
+                 String hql = "from University";
+                 Query q = session.createQuery(hql, University.class);
+                 List<University> list = q.getResultList();
+                 for (University u : list) {
+                     System.out.println("University: " + u.getUnivName() + " | Location: " + u.getLocation());
+                     List<StudentU> studs = u.getStudents();
+                     if (studs != null && !studs.isEmpty()) {
+                         for (StudentU s : studs) {
+                             System.out.println("   -> Student: " + s.getName() + " | Course: " + s.getCourse() + " | GPA: " + s.getGpa());
+                         }
+                     } else {
+                         System.out.println("   -> No students");
+                     }
+                     System.out.println("-------------------------------------------------");
+                 }
+                 session.close();
+                 break;
+             }
+
+             case 4: { // Update student GPA
+                 Session session = sessionFactory.openSession();
+                 Transaction tx = session.beginTransaction();
+                 System.out.print("Enter Student ID to update GPA: ");
+                 int sid = Integer.parseInt(sc.nextLine());
+                 StudentU s = session.get(StudentU.class, sid);
+                 if (s != null) {
+                     System.out.println("Current GPA: " + s.getGpa());
+                     System.out.print("Enter new GPA: ");
+                     double g = Double.parseDouble(sc.nextLine());
+                     s.setGpa(g);
+                     session.update(s);
+                     tx.commit();
+                     System.out.println("GPA updated.");
+                 } else {
+                     System.out.println("Student not found.");
+                     tx.rollback();
+                 }
+                 session.close();
+                 break;
+             }
+
+             case 5: { // Update university name
+                 Session session = sessionFactory.openSession();
+                 Transaction tx = session.beginTransaction();
+                 System.out.print("Enter University ID: ");
+                 int uid = Integer.parseInt(sc.nextLine());
+                 University u = session.get(University.class, uid);
+                 if (u != null) {
+                     System.out.print("Enter new name: ");
+                     u.setUnivName(sc.nextLine());
+                     session.update(u);
+                     tx.commit();
+                     System.out.println("University updated.");
+                 } else {
+                     System.out.println("Not found.");
+                     tx.rollback();
+                 }
+                 session.close();
+                 break;
+             }
+
+             case 6: { // Delete student (only student)
+                 Session session = sessionFactory.openSession();
+                 Transaction tx = session.beginTransaction();
+                 System.out.print("Enter Student ID to delete: ");
+                 int sid = Integer.parseInt(sc.nextLine());
+                 StudentU s = session.get(StudentU.class, sid);
+                 if (s != null) {
+                     University u = s.getUniversity();
+                     if (u != null) u.getStudents().remove(s); // remove from list
+                     session.remove(s);
+                     tx.commit();
+                     System.out.println("Student deleted.");
+                 } else {
+                     System.out.println("Student not found.");
+                     tx.rollback();
+                 }
+                 session.close();
+                 break;
+             }
+
+             case 7: { // Delete university (cascade deletes students)
+                 Session session = sessionFactory.openSession();
+                 Transaction tx = session.beginTransaction();
+                 System.out.print("Enter University ID to delete: ");
+                 int uid = Integer.parseInt(sc.nextLine());
+                 University u = session.get(University.class, uid);
+                 if (u != null) {
+                     session.remove(u); // cascade -> deletes students
+                     tx.commit();
+                     System.out.println("University deleted.");
+                 } else {
+                     System.out.println("Not found.");
+                     tx.rollback();
+                 }
+                 session.close();
+                 break;
+             }
+
+             case 8: { // HQL: Find students by university name
+                 Session session = sessionFactory.openSession();
+                 System.out.print("Enter University name: ");
+                 String uname = sc.nextLine();
+                 String hql = "select s from StudentU s where s.university.univName = :uname";
+                 Query q = session.createQuery(hql, StudentU.class);
+                 q.setParameter("uname", uname);
+                 List<StudentU> studs = q.getResultList();
+                 for (StudentU s : studs) {
+                     System.out.println("Student: " + s.getName() + " | GPA: " + s.getGpa());
+                 }
+                 session.close();
+                 break;
+             }
+
+             case 9: { // HQL: Find university by student name
+                 Session session = sessionFactory.openSession();
+                 System.out.print("Enter Student name: ");
+                 String sname = sc.nextLine();
+                 String hql = "select s.university from StudentU s where s.name = :sname";
+                 Query q = session.createQuery(hql, University.class);
+                 q.setParameter("sname", sname);
+                 List<University> res = q.getResultList();
+                 if (res.isEmpty()) System.out.println("Not found.");
+                 else for (University u : res) System.out.println("University: " + u.getUnivName() + " | Location: " + u.getLocation());
+                 session.close();
+                 break;
+             }
+
+             case 10: { // HQL: students with GPA > X
+                 Session session = sessionFactory.openSession();
+                 System.out.print("Enter GPA threshold: ");
+                 double x = Double.parseDouble(sc.nextLine());
+                 String hql = "from StudentU s where s.gpa > :g";
+                 Query q = session.createQuery(hql, StudentU.class);
+                 q.setParameter("g", x);
+                 List<Student> studs = q.getResultList();
+                 for (Student s : studs) System.out.println(s.getName() + " | GPA: " + s.getGpa());
+                 session.close();
+                 break;
+             }
+
+             case 11: { // HQL: universities with > N students
+                 Session session = sessionFactory.openSession();
+                 System.out.print("Enter N: ");
+                 int N = Integer.parseInt(sc.nextLine());
+                 String hql = "select u from University u where size(u.students) > :n";
+                 Query q = session.createQuery(hql, University.class);
+                 q.setParameter("n", N);
+                 List<University> res = q.getResultList();
+                 for (University u : res) System.out.println(u.getUnivName() + " | Students: " + u.getStudents().size());
+                 session.close();
+                 break;
+             }
+
+             case 12: {
+                 sessionFactory.close();
+                 sc.close();
+                 System.exit(0);
+             }
+
+             default:
+                 System.out.println("Invalid choice");
+         } 
+     } 
+ } 
+} 

@@ -1,0 +1,20 @@
+package com.infobeans.One_to_Many;
+
+import jakarta.persistence.Entity;
+import jakarta.persistence.Id;
+import jakarta.persistence.JoinColumn;
+import jakarta.persistence.ManyToOne;
+
+@Entity
+public class Employee {
+    @Id
+    private int empId;
+    private String name;
+    private String designation;
+    private double salary;
+
+    @ManyToOne
+    @JoinColumn(name = "dept_id")
+    private Department department;
+
+}

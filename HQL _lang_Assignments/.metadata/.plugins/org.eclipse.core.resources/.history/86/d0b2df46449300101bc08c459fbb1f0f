@@ -1,0 +1,19 @@
+package com.infobeans.ManyTOMany;
+
+import jakarta.persistence.Entity;
+import jakarta.persistence.Id;
+import jakarta.persistence.ManyToOne;
+
+@Entity
+public class Student {
+    @Id
+    private Integer studentId;
+    private String name;
+    private String course;
+    private Double gpa;
+
+    @ManyToOne(cascade = jakarta.persistence.CascadeType.ALL)
+   
+    private University university;
+
+}

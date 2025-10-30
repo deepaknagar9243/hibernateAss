@@ -1,0 +1,21 @@
+package com.infobeans.One_to_One_Bidirectional;
+
+import java.time.LocalDate;
+
+import jakarta.persistence.CascadeType;
+import jakarta.persistence.Entity;
+import jakarta.persistence.Id;
+import jakarta.persistence.OneToOne;
+
+@Entity
+public class Passport {
+
+    @Id
+    private String passportNumber;
+
+    private LocalDate issueDate;
+
+    @OneToOne(mappedBy = "password", cascade = CascadeType.ALL)
+   
+    private Citizen citizen;
+}

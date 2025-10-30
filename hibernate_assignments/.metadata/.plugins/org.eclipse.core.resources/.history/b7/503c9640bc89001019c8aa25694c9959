@@ -1,0 +1,159 @@
+package com.assignment4.Enrollment_System;
+
+import java.util.Scanner;
+
+import org.hibernate.Session;
+import org.hibernate.SessionFactory;
+import org.hibernate.Transaction;
+import org.hibernate.boot.MetadataSources;
+import org.hibernate.boot.registry.StandardServiceRegistry;
+import org.hibernate.boot.registry.StandardServiceRegistryBuilder;
+
+
+
+
+
+
+
+/**
+ * Hello world!
+ *
+ */
+public class App 
+{
+    public static void main( String[] args )
+    {
+        System.out.println( "Hello World!" );
+        
+        StandardServiceRegistry  registry = new  StandardServiceRegistryBuilder().configure("com/assignment4/Enrollment_System/hibernate.cfg.xml").build();
+        SessionFactory factory = new MetadataSources(registry).buildMetadata().buildSessionFactory();
+        Scanner sc = new Scanner(System.in);
+		while (true) {
+			
+			System.out.println("Crud operations");
+			System.out.println("1. Insert a new Product:");
+			System.out.println("2. Fetch Students by ID");
+			System.out.println("3. Update Student’s Year of Study");
+			System.out.println("4. Delete Student by RollNumber");
+			System.out.println("5. Exit");
+			System.out.println("Enter your choice:");
+			int choice = Integer.parseInt(sc.nextLine());
+			switch (choice) {
+			case 1:
+
+				System.out.println("Enter Student Id:");
+				int id = Integer.parseInt(sc.nextLine());
+
+				
+				System.out.println("Enter Student RollNumber:");
+				String rollNumber = sc.nextLine();
+				
+				System.out.println("Enter Studentt Name:");
+				String name = sc.nextLine();
+
+				System.out.println("Enter Student Course:");
+				String course = sc.nextLine();
+
+				System.out.println("Enter Product Email:");
+				String email = sc.nextLine();
+
+				System.out.println("Enter Product yearOfStudy:");
+				int yearOfStudy = Integer.parseInt(sc.nextLine());
+
+				Student s = new Student (id, rollNumber, name, course, email, yearOfStudy);
+
+				Session session = factory.openSession();
+				Transaction tx = session.beginTransaction();
+
+				session.persist(s);
+
+				System.out.println("product detail inserted");
+				tx.commit();
+				session.close();
+				break;
+				
+			case 2:
+				
+				System.out.println("Enter Studnet RollNumber for view Student detail :");
+				String rn = sc.nextLine();
+				
+				Session session1 = factory.openSession();
+				Student p2 = session1.get(Student.class, rn);
+				if (p2 != null) {
+					System.out.println(p2);
+				}
+
+				else {
+					System.out.println("Not Fount...");
+				}
+				session1.close();
+
+				break;
+				
+			
+				
+				
+				
+			case 3:
+				
+				Session session2 = factory.openSession();
+                Transaction tx2 =session2.beginTransaction();
+
+            	System.out.println( "Ask user for rollNumber and new year of study, then update the record."  );
+               String rollNo = sc.nextLine();
+                
+                Student p = session2.get(Student.class,rollNo);
+                
+                if(p!=null)
+                {
+                    System.out.println("Enter new Study Year: ");
+                    int q = sc.nextInt();
+                    sc.nextLine();
+                    p.setYearOfStudy(choice);
+                    session2.merge(p);
+                    
+                    }
+                else {
+                    System.out.println( "Student not found: " );
+                    
+                }
+                tx2.commit();
+                
+                break;
+                
+                
+			case 4:
+            
+				Session session3 = factory.openSession();
+                Transaction tx3 = session3.beginTransaction();
+
+            	System.out.println( "Enter RollNumber: " );
+               String id3 = sc.nextLine();
+                Student p3 =session3.get(Student.class,id3);
+                if(p3!=null) {
+                	session3.remove(p3);
+                    System.out.println( "Student deleted successfully: " );
+
+                }
+                else {
+                    System.out.println( "Student not found: " );
+                    
+                }
+                tx3.commit();
+                break;
+                
+                
+			case 5:
+				System.out.println("Exiting program...");
+
+				factory.close();
+				return;
+
+			default:
+				System.out.println("Invalid choice! Please try again.");
+
+    }
+     }
+    }
+    }
+

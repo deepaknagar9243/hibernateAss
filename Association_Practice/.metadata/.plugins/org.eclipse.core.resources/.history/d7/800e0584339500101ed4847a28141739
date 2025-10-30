@@ -1,0 +1,5 @@
+package com.infobeans.JPA_19;
+
+public class Student {
+
+}

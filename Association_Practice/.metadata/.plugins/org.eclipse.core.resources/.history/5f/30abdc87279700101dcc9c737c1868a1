@@ -1,0 +1,5 @@
+package com.infobeans.JPA_Ass2;
+
+public class Employee {
+
+}

@@ -1,0 +1,181 @@
+package com.infobeans.Many_to_Many_Association;
+
+import java.util.HashSet;
+import java.util.Scanner;
+import java.util.Set;
+
+import org.hibernate.Session;
+import org.hibernate.SessionFactory;
+import org.hibernate.Transaction;
+import org.hibernate.boot.MetadataSources;
+import org.hibernate.boot.registry.StandardServiceRegistry;
+import org.hibernate.boot.registry.StandardServiceRegistryBuilder;
+
+import com.mysql.cj.Query;
+
+/**
+ * Hello world!
+ *
+ */
+public class App {
+
+	public static void main(String[] args) {
+		System.out.println("Hello World!");
+
+		Scanner sc = new Scanner(System.in);
+		StandardServiceRegistry registry = new StandardServiceRegistryBuilder().configure("hibernate.cfg.xml").build();
+
+		SessionFactory sessionFactory = new MetadataSources(registry).buildMetadata().buildSessionFactory();
+		while (true) {
+			System.out.println("========= Student-Course Management =========");
+			System.out.println("1. Add New Student with Courses");
+			System.out.println("2. Add New Course with Students");
+			System.out.println("3. Enroll Existing Student into a Course");
+			System.out.println("4. View All Students with Their Courses");
+			System.out.println("5. View All Courses with Their Students");
+			System.out.println("6. Update Course Name by Course ID");
+			System.out.println("7. Update Student Details by Student ID");
+			System.out.println("8. Exit");
+			System.out.println("============================================");
+			System.out.print("Enter your choice: ");
+
+			int ch = Integer.parseInt(sc.nextLine());
+			switch (ch) {
+
+			case 1: {
+				Session session = sessionFactory.openSession();
+				Transaction tx = session.beginTransaction();
+
+				System.out.println("Enter Student ID");
+				int sid = Integer.parseInt(sc.nextLine());
+
+				System.out.println("Enter Student Name");
+
+				String sname = sc.nextLine();
+
+				System.out.println("Enter Studnet Age :");
+				int sage = Integer.parseInt(sc.nextLine());
+
+				System.out.println("Enter Studentt Marks: ");
+				double smarks = Double.parseDouble(sc.nextLine());
+
+				// Courses
+
+				Set<Course> courses = new HashSet<Course>();
+				System.out.println("Enter Number OF Courses for Assign this Student");
+				int n = Integer.parseInt(sc.nextLine());
+
+				for (int i = 1; i <= n; i++) {
+					System.out.println("Enter  Course ID:");
+					int cid = Integer.parseInt(sc.nextLine());
+
+					System.out.println("Enter Course Name :");
+					String cname = sc.nextLine();
+
+					Course c = new Course();
+					c.setCid(cid);
+					c.setCname(cname);
+
+					courses.add(c);
+
+				}
+
+				Student obj = new Student(sid, sname, sage, smarks, courses);
+				session.persist(obj);
+				System.out.println("Student Addes With Courses.....");
+
+				tx.commit();
+				session.close();
+
+				break;
+			}
+
+			case 2: {
+
+				Session session = sessionFactory.openSession();
+				Transaction tx = session.beginTransaction();
+
+				System.out.println("Enter  Course ID:");
+				int cid = Integer.parseInt(sc.nextLine());
+
+				System.out.println("Enter Course Name :");
+				String cname = sc.nextLine();
+
+				// Courses
+
+				Set<Student> set = new HashSet<Student>();
+				System.out.println("Enter Number OF Student for for " + cname);
+				int n = Integer.parseInt(sc.nextLine());
+
+				for (int i = 1; i <= n; i++) {
+					System.out.println("Enter Student ID");
+					int sid = Integer.parseInt(sc.nextLine());
+
+					System.out.println("Enter Student Name");
+
+					String sname = sc.nextLine();
+
+					System.out.println("Enter Studnet Age :");
+					int sage = Integer.parseInt(sc.nextLine());
+
+					System.out.println("Enter Studentt Marks: ");
+					double smarks = Double.parseDouble(sc.nextLine());
+
+					Student s = new Student();
+					s.setSid(sid);
+					s.setSname(sname);
+					s.setSage(sage);
+					s.setSmarks(smarks);
+					set.add(s);
+
+				}
+
+				Course obj = new Course(cid, cname, set);
+				session.persist(obj);
+				System.out.println("Course  Addes With Students .....");
+
+				tx.commit();
+				session.close();
+
+				break;
+			}
+
+			case 3: {
+				Session session = sessionFactory.openSession();
+				Transaction tx = session.beginTransaction();
+				System.out.println("Enter Student Id: for enroll in new corse:");
+				int sid = Integer.parseInt(sc.nextLine());
+				System.out.println("Enter Course Name  jisme Student ko add krvana hai:");
+				int cid = Integer.parseInt(sc.nextLine());
+
+				Student st = session.get(Student.class, sid);
+				Course cr = session.get(Course.class, cid);
+
+				if (cr != null) {
+
+					cr.getStudents().add(st);
+					session.merge(cr);
+					System.out.println("successfully enrolled");
+
+				} else {
+					System.out.println("s Course not found!");
+				}
+
+				tx.commit();
+				session.close();
+
+				break;
+			}
+
+			case 4:
+
+				Session session = sessionFactory.openSession();
+				String q = "from Student";
+                Query query = session.createQuery( q, Student.class);
+				session.close();
+
+				break;
+			}
+		}
+	}
+}

@@ -1,0 +1,22 @@
+package com.infobeans.ManyTOMany;
+
+import java.util.ArrayList;
+import java.util.List;
+
+import org.hibernate.annotations.CascadeType;
+
+import jakarta.persistence.Entity;
+import jakarta.persistence.Id;
+import jakarta.persistence.OneToMany;
+
+@Entity
+
+public class University {
+    @Id
+    private Integer univId;
+
+    private String univName;
+    private String location;
+
+    @OneToMany(mappedBy = "university", cascade = CascadeType.ALL)
+    private List<Student> students = new ArrayList<>();

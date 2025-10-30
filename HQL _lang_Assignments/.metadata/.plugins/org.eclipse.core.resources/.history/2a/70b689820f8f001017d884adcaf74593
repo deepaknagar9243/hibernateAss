@@ -1,0 +1,156 @@
+package com.infobeans.Project1;
+
+import java.util.List;
+import java.util.Scanner;
+
+import org.hibernate.Session;
+import org.hibernate.SessionFactory;
+import org.hibernate.Transaction;
+import org.hibernate.boot.MetadataSources;
+import org.hibernate.boot.registry.StandardServiceRegistry;
+import org.hibernate.boot.registry.StandardServiceRegistryBuilder;
+
+import org.hibernate.query.Query;
+
+/**
+ * Hello world!
+ *
+ */
+public class App {
+	public static void main(String[] args) {
+
+		Scanner sc = new Scanner(System.in);
+		System.out.println("Hello World!");
+		StandardServiceRegistry registry = new StandardServiceRegistryBuilder().configure("hibernate.cfg.xml").build();
+		SessionFactory sessionfactory = new MetadataSources(registry).buildMetadata().buildSessionFactory();
+
+		while (true) {
+			System.out.println("1. Insert Student:");
+			System.out.println("2. Fetch all students and display them.:");
+			System.out.println("3. Fetch students enrolled in \"Java\" course.");
+			System.out.println("4. Fetch students whose feesPaid > 10000");
+			System.out.println("5. Update course of a student by ID.:");
+			System.out.println("6. Update status of students whose feesPaid < 5000 ");
+			System.out.println("7. Sort students by feesPaid in descending order (HQL).");
+			System.out.println("8. Count total students (HQL aggregate function).");
+			System.out.println("9. Delete a student by ID.");
+			System.out.println("10. Bulk delete students with status = \"DROPPED\"");
+			System.out.println("11. Fetch students whose names start with 'A' ");
+			System.out.println("12. Fetch students whose age is between 20 and 30");
+			System.out.println("13. Fetch students enrolled in \"Java\" or \"Python\"");
+			System.out.println("14. Find the student with highest feesPaid ");
+			System.out.println("15. Calculate average feesPaid per course :");
+			System.out.println("16. Exit :");
+
+			System.out.println("Enter your choice : ");
+			int choice = Integer.parseInt(sc.nextLine());
+			switch (choice) {
+			case 1:{
+				Session session = sessionfactory.openSession();
+				Transaction tx = session.beginTransaction();
+				System.out.println("Enter Student Name:");
+				String name = sc.nextLine();
+				System.out.println("Enter Student Email:");
+				String email = sc.nextLine();
+
+				System.out.println("Enter Student Age:");
+				int age = Integer.parseInt(sc.nextLine());
+				System.out.println("Enter Student Course:");
+				String course = sc.nextLine();
+				System.out.println("Enter Student Status:");
+				String status = sc.nextLine();
+
+				System.out.println("Enter Student feesPaid:");
+				double feesPaid = Double.parseDouble(sc.nextLine());
+
+				Student obj = new Student(name, email, age, course, status, feesPaid);
+				session.persist(obj);
+
+				tx.commit();
+				session.close();
+				break;
+			}
+				
+			case 2:{
+				Session session2 = sessionfactory.openSession();
+				
+				String q = "from Student";
+				Query<Student> query = session2.createQuery(q, Student.class);
+				
+				
+				List <Student> list = query.getResultList();
+				
+				
+				if(!list.isEmpty()) {
+				for(Student s : list) {
+					System.out.println(s);
+				}}
+				else {
+					System.out.println("Not Found");
+				}
+				session2.close();
+				break;
+			}
+			case 3:{
+				Session session2 = sessionfactory.openSession();
+				
+				System.out.println("Enter a Course for Search Student");
+				
+				String course = sc.nextLine();
+				
+				String q = "from Student where course = :course";
+				Query<Student> query = session2.createQuery(q, Student.class);
+				
+				query.setParameter("course", course);
+				List <Student> list = query.getResultList();
+				if (!list.isEmpty()) {
+				
+				for(Student s : list) {
+					System.out.println(s);
+				}
+				}
+				
+				else {
+					System.out.println("not Found...");
+				}
+				
+				
+				session2.close();
+				break;
+				
+			}
+			
+			
+			case 4:
+			{
+				Session session2 = sessionfactory.openSession();
+				System.out.println("Enter Student feesPaid:  for search Student:");
+				double feesPaid = Double.parseDouble(sc.nextLine());
+				String q = "from Student where feesPaid >:feesPaid";
+				
+Query<Student> query = session2.createQuery(q, Student.class);
+				
+				query.setParameter("feesPaid", feesPaid);
+				List <Student> list = query.getResultList();
+				if (!list.isEmpty()) {
+				
+				for(Student s : list) {
+					System.out.println(s);
+				}
+				}
+				
+				else {
+					System.out.println("not Found...");
+				}
+				
+				session2.close();
+				break;	
+			}
+			
+			
+			}
+			}
+		}
+
+	}
+

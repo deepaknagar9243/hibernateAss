@@ -1,0 +1,13 @@
+package com.assignment4.Enrollment_System;
+
+/**
+ * Hello world!
+ *
+ */
+public class App 
+{
+    public static void main( String[] args )
+    {
+        System.out.println( "Hello World!" );
+    }
+}

@@ -1,0 +1,5 @@
+package com.infobeans.Many_to_Many_Association;
+
+public class Student {
+
+}
